@@ -7,8 +7,6 @@ print(type(c))
 x = int(input("Entrer un nombre: "))
 a = 1
 b = 2
-a = b
-b = b
 print("la valeur de a est : ", a)
 print("La valeur de b est: ",  b)
 
